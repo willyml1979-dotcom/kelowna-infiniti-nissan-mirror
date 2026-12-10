@@ -1,7 +1,7 @@
 {
   "dealership": "Kelowna Infiniti Nissan",
-  "generated_at": "2026-11-18T14:50:07",
-  "vehicle_count": 106,
+  "generated_at": "2026-12-10T02:21:20",
+  "vehicle_count": 115,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -14,19 +14,35 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Nissan Murano 2015 for salein Kelowna",
-      "vin": "5N1AZ2MH3FN284043",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/91400a7e1125.html",
-      "condition": "used",
-      "price": 14900.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Honda Accord Sedan 2016 for salein Kelowna",
       "vin": "1HGCR2F00GA803144",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/f8b4bb7f187f.html",
       "condition": "used",
       "price": 16555.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Murano 2016 for salein Kelowna",
+      "vin": "5N1AZ2MH8GN135127",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/20829bde745a.html",
+      "condition": "used",
+      "price": 16900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Rogue 2016 for salein Kelowna",
+      "vin": "5N1AT2MV0GC807264",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/d2bc2abafb62.html",
+      "condition": "used",
+      "price": 11900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Sentra 2016 for salein Kelowna",
+      "vin": "3N1AB7AP5GL656441",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/1e685aae0737.html",
+      "condition": "used",
+      "price": 9888.0,
       "price_currency": "CAD"
     },
     {
@@ -38,14 +54,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Ford Escape 2017 for salein Kelowna",
-      "vin": "1FMCU9J97HUE11091",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/bb9818e7636d.html",
-      "condition": "used",
-      "price": 14900.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Ford Explorer 2017 for salein Kelowna",
       "vin": "1FM5K8D84HGA38702",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/9f34807fc8c8.html",
@@ -54,11 +62,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus RX 350 2017 for salein Kelowna",
-      "vin": "2T2BZMCA3HC084886",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/5218c6cd47b3.html",
+      "name": "Honda CR-V 2017 for salein Kelowna",
+      "vin": "2HKRW2H99HH130183",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/24c9d5c52b67.html",
       "condition": "used",
-      "price": 25283.0,
+      "price": 24900.0,
       "price_currency": "CAD"
     },
     {
@@ -70,11 +78,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Nissan Qashqai 2017 for salein Kelowna",
+      "vin": "JN1BJ1CRXHW129624",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/3756d339305d.html",
+      "condition": "used",
+      "price": 17900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Nissan Rogue 2017 for salein Kelowna",
       "vin": "5N1AT2MV6HC786020",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/3defe8346e1b.html",
       "condition": "used",
       "price": 17900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Titan XD 2017 for salein Kelowna",
+      "vin": "1N6BA1F45HN533852",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/607acc91627d.html",
+      "condition": "used",
+      "price": 31900.0,
       "price_currency": "CAD"
     },
     {
@@ -86,6 +110,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "GMC Sierra 1500 2018 for salein Kelowna",
+      "vin": "3GTU2MEC9JG129566",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/7128dd454b75.html",
+      "condition": "used",
+      "price": 25900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Grand Cherokee 2018 for salein Kelowna",
+      "vin": "1C4RJFBG1JC510598",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/5f67932f6b2a.html",
+      "condition": "used",
+      "price": 24900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Nissan Rogue 2018 for salein Kelowna",
       "vin": "5N1AT2MV5JC777279",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/4fff494c4314.html",
@@ -94,19 +134,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Acura RDX 2019 for salein Kelowna",
-      "vin": "5J8TC2H61KL806120",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/202c77b244da.html",
-      "condition": "used",
-      "price": 19900.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Ford Escape 2019 for salein Kelowna",
       "vin": "1FMCU9GD0KUC12502",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/f88fefbb2f93.html",
       "condition": "used",
-      "price": 16788.0,
+      "price": 15250.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Explorer 2019 for salein Kelowna",
+      "vin": "1FM5K8FH4KGA65418",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/235af5931a5d.html",
+      "condition": "used",
+      "price": 23900.0,
       "price_currency": "CAD"
     },
     {
@@ -115,14 +155,6 @@
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/1310e94573bf.html",
       "condition": "used",
       "price": 21900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Infiniti QX80 2019 for salein Kelowna",
-      "vin": "JN8AZ2NE0K9228528",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/9d5a24e27f26.html",
-      "condition": "used",
-      "price": 39900.0,
       "price_currency": "CAD"
     },
     {
@@ -198,6 +230,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Nissan Murano 2021 for salein Kelowna",
+      "vin": "5N1AZ2CS4MC120516",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/7a7791ee6898.html",
+      "condition": "used",
+      "price": 25900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Ford F-150 2022 for salein Kelowna",
       "vin": "1FTEW1E89NFA82498",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/d2f9608edd51.html",
@@ -266,7 +306,7 @@
       "vin": "5N1DR3CE0PC219321",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/ab572f664a18.html",
       "condition": "used",
-      "price": 36900.0,
+      "price": 35499.0,
       "price_currency": "CAD"
     },
     {
@@ -274,7 +314,7 @@
       "vin": "JN8BT3BB1PW209503",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/17842eb22274.html",
       "condition": "used",
-      "price": 25900.0,
+      "price": 25000.0,
       "price_currency": "CAD"
     },
     {
@@ -282,21 +322,13 @@
       "vin": "3TYCZ5ANXPT144158",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/b7f60dfee2e5.html",
       "condition": "used",
-      "price": 45900.0,
+      "price": 44900.0,
       "price_currency": "CAD"
     },
     {
       "name": "Chevrolet Silverado 1500 2024 for salein Kelowna",
       "vin": "2GCUDDED6R1221015",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/e3b187aadd2a.html",
-      "condition": "used",
-      "price": 46900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "GMC Sierra 1500 2024 for salein Kelowna",
-      "vin": "3GTUUBEDXRG239934",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/f87d3f75a37f.html",
       "condition": "used",
       "price": 46900.0,
       "price_currency": "CAD"
@@ -311,18 +343,10 @@
     },
     {
       "name": "Infiniti Q50 2024 for salein Kelowna",
-      "vin": "JN1EV7BR3RM632172",
+      "vin": "JN1EV7BR2RM632194",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/c0dc3d0c042b.html",
       "condition": "used",
-      "price": 35900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Infiniti QX60 2024 for salein Kelowna",
-      "vin": "5N1DL1GS5RC353301",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/23fdb86464b2.html",
-      "condition": "used",
-      "price": 51900.0,
+      "price": 34900.0,
       "price_currency": "CAD"
     },
     {
@@ -350,6 +374,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Nissan Pathfinder 2024 for salein Kelowna",
+      "vin": "5N1DR3DF3RC230825",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/115a34da448c.html",
+      "condition": "used",
+      "price": 43900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Nissan Rogue 2024 for salein Kelowna",
       "vin": "JN8BT3AB9RW438127",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/b361c56ba4e8.html",
@@ -358,11 +390,19 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Toyota Land Cruiser 2024 for salein Kelowna",
+      "vin": "JTEABFAJ7RK009459",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/811666015835.html",
+      "condition": "used",
+      "price": 65900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Volkswagen Golf R 2024 for salein Kelowna",
       "vin": "WVWCB7CDXRW140050",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/f2c9c4b38e32.html",
       "condition": "used",
-      "price": 44900.0,
+      "price": 42900.0,
       "price_currency": "CAD"
     },
     {
@@ -371,6 +411,22 @@
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/01abb3a830ca.html",
       "condition": "used",
       "price": 33800.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Infiniti QX50 2025 for salein Kelowna",
+      "vin": "3PCAJ5EB7SF112565",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/9f330d0d47f1.html",
+      "condition": "used",
+      "price": 43900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda CX-50 2025 for salein Kelowna",
+      "vin": "7MMVABDY8SN318467",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/79a1b3c7bcb6.html",
+      "condition": "used",
+      "price": 40900.0,
       "price_currency": "CAD"
     },
     {
@@ -387,6 +443,22 @@
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/01a80baf6b6d.html",
       "condition": "used",
       "price": 26777.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Tacoma 2025 for salein Kelowna",
+      "vin": "3TYLB5JN7ST085003",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/d0af21480ae5.html",
+      "condition": "used",
+      "price": 49788.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota RAV4 Hybrid 2026 for salein Kelowna",
+      "vin": "2T36CRAV8TW042450",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/93034c8ddfc3.html",
+      "condition": "used",
+      "price": 59900.0,
       "price_currency": "CAD"
     },
     {
@@ -486,36 +558,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2010 Toyota Matrix XR AWDin Kelowna",
-      "vin": "2T1LE4EEXAC018507",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/9813a3b58ced.html",
-      "year": 2010,
-      "make": "Toyota",
-      "model": "Matrix XR AWDin Kelowna",
-      "condition": "used",
-      "price": 13900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Nissan Murano SL AWDin Kelowna",
-      "vin": "5N1AZ2MH3FN284043",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/bbe8d1e5beb7.html",
-      "year": 2015,
+      "name": "2016 Nissan Murano Platinum AWDin Kelowna",
+      "vin": "5N1AZ2MH8GN135127",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/32f14503d0f8.html",
+      "year": 2016,
       "make": "Nissan",
       "model": "Murano",
       "condition": "used",
-      "price": 14900.0,
+      "price": 16900.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Ford Escape Titanium 4WDin Kelowna",
-      "vin": "1FMCU9J97HUE11091",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/b6db05420273.html",
-      "year": 2017,
-      "make": "Ford",
-      "model": "Escape",
+      "name": "2016 Nissan Rogue SL Premium AWDin Kelowna",
+      "vin": "5N1AT2MV0GC807264",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/98c9f2b1e034.html",
+      "year": 2016,
+      "make": "Nissan",
+      "model": "Rogue",
       "condition": "used",
-      "price": 14900.0,
+      "price": 11900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2016 Nissan Sentra 1.8 SV w/Moonroofin Kelowna",
+      "vin": "3N1AB7AP5GL656441",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/22004e49b8ae.html",
+      "year": 2016,
+      "make": "Nissan",
+      "model": "Sentra",
+      "condition": "used",
+      "price": 9888.0,
       "price_currency": "CAD"
     },
     {
@@ -527,6 +599,17 @@
       "model": "Pathfinder",
       "condition": "used",
       "price": 18900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Nissan Qashqai S AWDin Kelowna",
+      "vin": "JN1BJ1CRXHW129624",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/918b71e9b795.html",
+      "year": 2017,
+      "make": "Nissan",
+      "model": "Qashqai",
+      "condition": "used",
+      "price": 17900.0,
       "price_currency": "CAD"
     },
     {
@@ -552,6 +635,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2017 Nissan Titan XD Platinum Reserve Crew Cab 4WDin Kelowna",
+      "vin": "1N6BA1F45HN533852",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/6c91ab2fcf83.html",
+      "year": 2017,
+      "make": "Nissan",
+      "model": "Titan",
+      "condition": "used",
+      "price": 31900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2018 Nissan Rogue SV AWD w/Moonroof + Technology Packagein Kelowna",
       "vin": "5N1AT2MV5JC777279",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/da3790e9461c.html",
@@ -574,6 +668,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2021 Nissan Murano SL AWDin Kelowna",
+      "vin": "5N1AZ2CS4MC120516",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/1266e8c5cfe4.html",
+      "year": 2021,
+      "make": "Nissan",
+      "model": "Murano",
+      "condition": "used",
+      "price": 25900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 Nissan Murano Platinum AWDin Kelowna",
       "vin": "5N1AZ2DS0NC125373",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/4e25865206c9.html",
@@ -582,17 +687,6 @@
       "model": "Murano",
       "condition": "used",
       "price": 29500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Nissan Armada Platinum 4WD w/Captain's Chairsin Kelowna",
-      "vin": "JN8AY2DB4P9836117",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/761fbb411600.html",
-      "year": 2023,
-      "make": "Nissan",
-      "model": "Armada",
-      "condition": "used",
-      "price": 49900.0,
       "price_currency": "CAD"
     },
     {
@@ -614,7 +708,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 27900.0,
+      "price": 27200.0,
       "price_currency": "CAD"
     },
     {
@@ -625,7 +719,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 25900.0,
+      "price": 25000.0,
       "price_currency": "CAD"
     },
     {
@@ -636,7 +730,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 29900.0,
+      "price": 27900.0,
       "price_currency": "CAD"
     },
     {
@@ -647,18 +741,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 27900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Nissan Frontier PRO-4X Luxury Package Crew Cab 4WDin Kelowna",
-      "vin": "1N6ED1EK2RN603765",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/1e181c4431ad.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Frontier",
-      "condition": "used",
-      "price": 50900.0,
+      "price": 27500.0,
       "price_currency": "CAD"
     },
     {
@@ -669,18 +752,7 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "used",
-      "price": 20888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Nissan Kicks 1.6 SR FWD w/Premium Packagein Kelowna",
-      "vin": "3N1CP5DV3RL565194",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/18c731588d83.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 23900.0,
+      "price": 19900.0,
       "price_currency": "CAD"
     },
     {
@@ -691,40 +763,18 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "used",
+      "price": 22777.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Nissan Kicks 1.6 SV FWDin Kelowna",
+      "vin": "3N1CP5CV8RL587015",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/45230172f3a1.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used",
       "price": 22900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Nissan Rogue S AWDin Kelowna",
-      "vin": "JN8BT3AB9RW438127",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/e21195f1ae10.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 23900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Nissan Rogue Platinum AWDin Kelowna",
-      "vin": "JN8BT3DD5RW253960",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/cad78eff9cec.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 25900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Nissan Rogue Platinum AWDin Kelowna",
-      "vin": "JN8BT3DDXRW452485",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/6c4005f36e67.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 32788.0,
       "price_currency": "CAD"
     },
     {
@@ -750,25 +800,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Pathfinder S 4WD 8 Passengerin Kelowna",
-      "vin": "5N1DR3AC4SC237203",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/4772f8047266.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Pathfinder",
-      "condition": "used",
-      "price": 40900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Rogue Platinum AWD w/Tech Packagein Kelowna",
-      "vin": "JN8BT3DD6SW470732",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/03e4d9576ef3.html",
-      "year": 2025,
+      "name": "2024 Nissan Rogue Platinum AWDin Kelowna",
+      "vin": "JN8BT3DD8RW454848",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/786799daab88.html",
+      "year": 2024,
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 35688.0,
+      "price": 31900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Nissan Rogue SV Moonroof AWD w/Premium Packagein Kelowna",
+      "vin": "JN8BT3BB6RW287097",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/68e2ca33b0b9.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 28900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Nissan Rogue S AWDin Kelowna",
+      "vin": "JN8BT3AB0RW442616",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/969f92be50cd.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 24900.0,
       "price_currency": "CAD"
     },
     {
@@ -791,6 +852,17 @@
       "model": "Rogue",
       "condition": "used",
       "price": 26777.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Nissan Rogue Midnight Edition AWDin Kelowna",
+      "vin": "JN8BT3BB6SW422942",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/07fefe59b354.html",
+      "year": 2025,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 31888.0,
       "price_currency": "CAD"
     },
     {
