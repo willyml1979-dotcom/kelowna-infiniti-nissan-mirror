@@ -1,6 +1,6 @@
 {
   "dealership": "Kelowna Infiniti Nissan",
-  "generated_at": "2026-12-10T02:21:20",
+  "generated_at": "2026-12-10T02:36:32",
   "vehicle_count": 115,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -479,10 +479,10 @@
     },
     {
       "name": "Nissan Pathfinder 2026 for salein Kelowna",
-      "vin": "5N1DR3BE7TC296845",
+      "vin": "5N1DR3DJ4TC262971",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/new/b60b807965fc.html",
       "condition": "new",
-      "price": 57448.0,
+      "price": 61748.0,
       "price_currency": "CAD"
     },
     {
@@ -495,7 +495,7 @@
     },
     {
       "name": "Nissan Sentra 2026 for salein Kelowna",
-      "vin": "3N1AB9BV2TY288676",
+      "vin": "3N1AB9BVXTY305952",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/new/f6625e948871.html",
       "condition": "new",
       "price": 27368.0,
@@ -511,10 +511,10 @@
     },
     {
       "name": "Nissan Armada 2027 for salein Kelowna",
-      "vin": "JN8AY3DE4V9460418",
+      "vin": "JN8AY3DEXV9460407",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/new/a0593f91794e.html",
       "condition": "new",
-      "price": 94298.0,
+      "price": 91798.0,
       "price_currency": "CAD"
     },
     {
@@ -551,10 +551,10 @@
     },
     {
       "name": "Nissan Rogue 2027 for salein Kelowna",
-      "vin": "JN8BT3BB9VW150553",
+      "vin": "JN8BT3AB1VW493195",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/new/55ec2dcc884d.html",
       "condition": "new",
-      "price": 41128.0,
+      "price": 37528.0,
       "price_currency": "CAD"
     },
     {
@@ -986,13 +986,13 @@
     },
     {
       "name": "2027 Nissan Armadain Kelowna",
-      "vin": "JN8AY3DE4V9460418",
+      "vin": "JN8AY3FB5V9163323",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/new/9bce7cc10cba.html",
       "year": 2027,
       "make": "Nissan",
       "model": "Armadain Kelowna",
       "condition": "new",
-      "price": 83298.0,
+      "price": 80798.0,
       "price_currency": "CAD"
     },
     {
@@ -1035,7 +1035,7 @@
     },
     {
       "name": "2027 Nissan Roguein Kelowna",
-      "vin": "JN8BT3BB9VW150553",
+      "vin": "JN8BT3AB4VW151031",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/new/72e1051647fb.html",
       "year": 2027,
       "make": "Nissan",
