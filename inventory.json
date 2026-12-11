@@ -1,6 +1,6 @@
 {
   "dealership": "Kelowna Infiniti Nissan",
-  "generated_at": "2026-12-11T00:17:05",
+  "generated_at": "2026-12-11T00:21:45",
   "vehicle_count": 115,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -519,10 +519,10 @@
     },
     {
       "name": "Nissan Kicks 2027 for salein Kelowna",
-      "vin": "3N8AP6CB6VL334404",
+      "vin": "3N8AP6CB8VL335120",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/new/5d7ea5e3fe26.html",
       "condition": "new",
-      "price": 34328.0,
+      "price": 34148.0,
       "price_currency": "CAD"
     },
     {
@@ -886,7 +886,7 @@
       "make": "Nissan",
       "model": "Armadain Kelowna",
       "condition": "new",
-      "price": 78048.0,
+      "price": 77298.0,
       "price_currency": "CAD"
     },
     {
@@ -900,7 +900,7 @@
     },
     {
       "name": "2026 Nissan Kicksin Kelowna",
-      "vin": "3N8AP6BE6TL349168",
+      "vin": "3N8AP6BB0TL393222",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/new/f31604125b55.html",
       "year": 2026,
       "make": "Nissan",
@@ -926,12 +926,12 @@
       "make": "Nissan",
       "model": "Muranoin Kelowna",
       "condition": "new",
-      "price": 58648.0,
+      "price": 57648.0,
       "price_currency": "CAD"
     },
     {
       "name": "2026 Nissan Pathfinderin Kelowna",
-      "vin": "5N1DR3BE7TC296845",
+      "vin": "5N1DR3DJ4TC262971",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/new/538ad1f8ad08.html",
       "year": 2026,
       "make": "Nissan",
@@ -954,7 +954,7 @@
       "make": "Nissan",
       "model": "Rogue Plug-In",
       "condition": "new",
-      "price": 50893.0,
+      "price": 50143.0,
       "price_currency": "CAD"
     },
     {
