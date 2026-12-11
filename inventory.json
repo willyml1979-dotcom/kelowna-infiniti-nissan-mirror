@@ -1,6 +1,6 @@
 {
   "dealership": "Kelowna Infiniti Nissan",
-  "generated_at": "2026-12-10T02:36:32",
+  "generated_at": "2026-12-11T00:17:05",
   "vehicle_count": 115,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -18,7 +18,7 @@
       "vin": "1HGCR2F00GA803144",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/f8b4bb7f187f.html",
       "condition": "used",
-      "price": 16555.0,
+      "price": 15900.0,
       "price_currency": "CAD"
     },
     {
@@ -106,7 +106,7 @@
       "vin": "4S3BNCD60H3040194",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/8f03f570c1e7.html",
       "condition": "used",
-      "price": 18900.0,
+      "price": 15900.0,
       "price_currency": "CAD"
     },
     {
@@ -162,7 +162,7 @@
       "vin": "1C4HJXFN2KW549131",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/0da1fe32ebc5.html",
       "condition": "used",
-      "price": 35900.0,
+      "price": 29900.0,
       "price_currency": "CAD"
     },
     {
@@ -178,7 +178,7 @@
       "vin": "2LMPJ8LP0KBL12954",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/89697251015a.html",
       "condition": "used",
-      "price": 29900.0,
+      "price": 28500.0,
       "price_currency": "CAD"
     },
     {
@@ -187,14 +187,6 @@
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/6665e953ba8f.html",
       "condition": "used",
       "price": 22900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus RX 2020 for salein Kelowna",
-      "vin": "2T2YZMDA1LC218022",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/5575f5f3fe2a.html",
-      "condition": "used",
-      "price": 37900.0,
       "price_currency": "CAD"
     },
     {
@@ -210,7 +202,7 @@
       "vin": "5TFCZ5AN3LX234090",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/082bdf0cbfa7.html",
       "condition": "used",
-      "price": 54900.0,
+      "price": 53888.0,
       "price_currency": "CAD"
     },
     {
@@ -266,7 +258,7 @@
       "vin": "5N1AZ2DS0NC125373",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/fd61ee222d2f.html",
       "condition": "used",
-      "price": 29500.0,
+      "price": 26900.0,
       "price_currency": "CAD"
     },
     {
@@ -274,7 +266,7 @@
       "vin": "5TFLA5DB0NX034876",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/4b91f55ae9f4.html",
       "condition": "used",
-      "price": 47900.0,
+      "price": 47500.0,
       "price_currency": "CAD"
     },
     {
@@ -330,7 +322,7 @@
       "vin": "2GCUDDED6R1221015",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/e3b187aadd2a.html",
       "condition": "used",
-      "price": 46900.0,
+      "price": 44900.0,
       "price_currency": "CAD"
     },
     {
@@ -410,7 +402,7 @@
       "vin": "3FMCR9BNXSRE32920",
       "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/01abb3a830ca.html",
       "condition": "used",
-      "price": 33800.0,
+      "price": 32900.0,
       "price_currency": "CAD"
     },
     {
@@ -686,7 +678,7 @@
       "make": "Nissan",
       "model": "Murano",
       "condition": "used",
-      "price": 29500.0,
+      "price": 26900.0,
       "price_currency": "CAD"
     },
     {
@@ -830,6 +822,17 @@
       "model": "Rogue",
       "condition": "used",
       "price": 24900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Nissan Pathfinder S 4WD 8 Passengerin Kelowna",
+      "vin": "5N1DR3AC4SC237203",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-infiniti-nissan-mirror/used/4772f8047266.html",
+      "year": 2025,
+      "make": "Nissan",
+      "model": "Pathfinder",
+      "condition": "used",
+      "price": 40900.0,
       "price_currency": "CAD"
     },
     {
